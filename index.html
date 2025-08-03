@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gratitude</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #1a1a1a, #3a3a3a);
+      color: #f1f1f1;
+      font-family: 'EB Garamond', serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      backdrop-filter: blur(8px);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .quote {
+      font-size: 1.9rem;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .emphasize {
+      color: #ffb347;
+      font-style: italic;
+    }
+
+    .footer {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1rem;
+      color: #ccc;
+      margin-top: 20px;
+    }
+
+    .credit {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.5);
+      font-style: italic;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .quote {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="quote">
+      Thank You, Lord, for today.<br><br>
+      For the breath in my lungs, the beating of my heart,<br>
+      and the peace that surpasses all understanding.<br><br>
+      Even in trials, <span class="emphasize">You are faithful</span>.<br>
+      Even in silence, <span class="emphasize">You are near</span>.<br><br>
+      I don't take this moment for granted —<br>
+      it's a gift, a blessing, a new beginning.<br><br>
+      <span class="emphasize">Thank You for grace I didn't earn and love I don't deserve.</span>
+    </div>
+    <div class="footer">
+      — A prayer from the heart<br>
+      <span class="credit">Written with faith</span>
+    </div>
+  </div>
+</body>
+</html>
